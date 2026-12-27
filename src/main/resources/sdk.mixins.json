@@ -1,0 +1,1 @@
+{ "required": true, "package": "dev.sdk.mixin", "compatibilityLevel": "JAVA_21", "client": ["CameraMixin"], "injectors": { "defaultRequire": 1 } }

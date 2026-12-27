@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "sdk",
+  "version": "1.0.0",
+  "name": "SDK - Neon-Black Creation",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.sdk.SdkMod"], "client": ["dev.sdk.client.SdkClient"] },
+  "mixins": ["sdk.mixins.json"],
+  "depends": { "fabricloader": ">=0.17.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
